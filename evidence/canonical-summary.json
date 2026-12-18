@@ -1,0 +1,19 @@
+{
+  "actual_private_janus": true,
+  "authority_withdrawn": true,
+  "authorized_protected_http": 200,
+  "committed_synthetic_effects": 1,
+  "in_flight_cancellation_claimed": false,
+  "independently_reproduced_by_this_public_reference": false,
+  "lane": "historical_private_qualification",
+  "next_protected_http": 403,
+  "openclaw_version": "2026.12.13",
+  "openshell_separate_provider_detach_confirmed": true,
+  "openshell_version": "0.1.12",
+  "passed_checks": 30,
+  "post_withdrawal_control_http": 200,
+  "post_withdrawal_synthetic_effects": 0,
+  "protected_denial_origin": "Janus admission",
+  "real_model_agent": true,
+  "total_checks": 30
+}

@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "authorized_200": true,
+    "control_200": true,
+    "missing_credential_401": true,
+    "one_committed_effect": true,
+    "withdrawal_denies_next_403": true,
+    "wrong_credential_401": true,
+    "zero_effects_after_withdrawal": true
+  },
+  "committed_effects": 1,
+  "in_flight_cancellation_tested": false,
+  "janus_used": false,
+  "lane": "loopback_reference_only",
+  "model_used": false,
+  "openshell_used": false,
+  "passed": 7,
+  "post_withdrawal_effects": 0,
+  "total": 7
+}
